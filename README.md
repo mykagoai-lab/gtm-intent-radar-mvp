@@ -13,7 +13,7 @@ Most hiring-intent platforms lock pricing behind $49–$799/mo subscriptions, cr
 | Feature | GTM Intent Radar (This Actor) | TheirStack / PredictLeads | Enterprise DBs (ZoomInfo) |
 | :--- | :--- | :--- | :--- |
 | **Data Source** | Official public Greenhouse, Lever & Ashby APIs | Aggregated crawlers (rate-limited) | Sales-gated contact DB |
-| **Pricing Model** | **Pay-Per-Event (`$0.01` / signal, $10 / 1k)** | $19–$799/mo subscriptions & credits | $3,000–$15,000+/yr annual lock-in |
+| **Pricing Model** | **Pay-Per-Event (`$0.005` / signal, $5 / 1k)** | $19–$799/mo subscriptions & credits | $3,000–$15,000+/yr annual lock-in |
 | **Tech Stack Detection** | **100+ B2B / AI / Cloud / GTM / Security keywords** | Credit-gated filters | Limited hiring context |
 | **Daily Delta Tracking** | Built-in (`is_new_posting: true/false`) | Higher-tier plan required | Enterprise add-on |
 | **Outreach Briefs** | **Auto-generated per role** (`account_outreach_brief`) | Raw job records only | Manual SDR research |
@@ -90,7 +90,7 @@ Most hiring-intent platforms lock pricing behind $49–$799/mo subscriptions, cr
 ## Pricing (Pay-Per-Event)
 
 * **Actor Start:** `$0.005` per run (first 5 seconds of platform compute waived)
-* **GTM Intent Signal (`apify-default-dataset-item`):** `$0.01` per enriched job signal (**$10 per 1,000 signals**)
+* **GTM Intent Signal (`apify-default-dataset-item`):** `$0.005` per enriched job signal (**$5 per 1,000 signals**)
 * No monthly commitment. You can cap maximum spend per run directly in Apify Console.
 
 ---

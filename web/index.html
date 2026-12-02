@@ -38,7 +38,7 @@
       <div class="brand">⚡ GTM Intent Radar</div>
       <div style="display:flex;gap:10px;align-items:center;">
         <span class="badge">Official Public ATS API</span>
-        <span class="badge">Pay-Per-Event from $0.01/signal</span>
+        <span class="badge">Pay-Per-Event from $0.005/signal</span>
       </div>
     </nav>
     <section class="hero">
@@ -71,7 +71,7 @@
       </table>
       <div class="paywall">
         <div>
-          <strong>🔒 Full Multi-ATS &amp; Automation on Apify Store ($0.01/signal · No Monthly Lock-in)</strong><br />
+          <strong>🔒 Full Multi-ATS &amp; Automation on Apify Store ($0.005/signal · No Monthly Lock-in)</strong><br />
           <span style="color:#cbd5e1;font-size:0.88rem;">Unlock Greenhouse + Lever + Ashby batch runs, Daily Delta Alerts, Clay / n8n / Slack Webhooks, AI Outreach Briefs &amp; CSV/JSON export.</span>
         </div>
         <a href="https://apify.com/clearbenchlab/gtm-intent-radar-ats-signals" target="_blank" rel="noopener" style="text-decoration:none;"><button type="button">Run on Apify Store →</button></a>
@@ -95,7 +95,7 @@
       runLiveLookup();
     }
     async function runLiveLookup() {
-      if (getLeft() <= 0) { alert("Free tier limit (15 lookups) reached. Run full batch & webhooks on Apify Store from $0.01/signal."); return; }
+      if (getLeft() <= 0) { alert("Free tier limit (15 lookups) reached. Run full batch & webhooks on Apify Store from $0.005/signal."); return; }
       const slug = (document.getElementById("slugInput").value || "").trim().toLowerCase().replace(/\..*$/, "");
       if (!slug) return;
       const statusEl = document.getElementById("statusText");
