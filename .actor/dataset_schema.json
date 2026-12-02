@@ -1,0 +1,74 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "company_name": {
+        "type": "string"
+      },
+      "company_domain": {
+        "type": "string"
+      },
+      "ats_source": {
+        "type": "string"
+      },
+      "job_title": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "posted_at": {
+        "type": "string"
+      },
+      "source_url": {
+        "type": "string"
+      },
+      "tech_signals": {
+        "type": "array"
+      },
+      "salary_range": {
+        "type": "string"
+      },
+      "salary_source": {
+        "type": "string"
+      },
+      "active_buying_triggers": {
+        "type": "array"
+      },
+      "account_intent_score": {
+        "type": "integer"
+      },
+      "intent_tier": {
+        "type": "string"
+      },
+      "is_new_posting": {
+        "type": "boolean"
+      },
+      "account_outreach_brief": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "GTM Buying Signals Overview",
+      "transformation": {
+        "fields": [
+          "company_name",
+          "job_title",
+          "account_intent_score",
+          "intent_tier",
+          "tech_signals",
+          "salary_range",
+          "active_buying_triggers",
+          "is_new_posting",
+          "source_url"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

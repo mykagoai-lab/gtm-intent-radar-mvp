@@ -1,0 +1,35 @@
+name: Daily GTM Intent Delta Radar ($0 Infra)
+
+on:
+  schedule:
+    - cron: '0 13 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  run-delta-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install lightweight dependency
+        run: pip install requests
+
+      - name: Run Live ATS Intent Radar (Pro Delta Mode)
+        env:
+          WEBHOOK_URL: ${{ secrets.CLAY_N8N_WEBHOOK_URL }}
+        run: |
+          python src/main.py --tier PRO --webhook-url "$WEBHOOK_URL" --out output/latest_signals.json
+
+      - name: Commit updated delta snapshot (Zero-DB $0 State)
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GTM Intent Radar Bot"
+          git add state/seen_jobs.json output/latest_signals.json
+          git diff --staged --quiet || git commit -m "chore: update daily ATS intent delta snapshot"
+          git push

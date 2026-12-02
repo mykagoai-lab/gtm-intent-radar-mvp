@@ -1,0 +1,2255 @@
+{
+  "schema_version": "gtm_intent_radar.v1",
+  "generated_at": "2026-12-02T01:43:06.208942+00:00",
+  "plan_tier": "PRO",
+  "summary": {
+    "total_records": 75,
+    "hot_intent_records": 62,
+    "new_delta_records": 0
+  },
+  "leads": [
+    {
+      "job_uid": "eb21a702c91e656e",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Abuse Investigator",
+      "location": "Seattle, San Francisco, New York City",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8172510",
+      "tech_signals": [
+        "databricks",
+        "sql_analytics",
+        "python",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "DATA_STACK",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "",
+      "salary_source": "UNAVAILABLE",
+      "active_buying_triggers": [],
+      "account_intent_score": 60,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Abuse Investigator' via Greenhouse (Intent 60/100 [WARM]). Detected stack: [databricks, sql_analytics, python, payments_fintech]. Triggers: ['ACTIVE_HIRING']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8172510) and align value prop to databricks, sql_analytics, python, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "b37fbb3585a734e5",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, AI Sales",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8138044",
+      "tech_signals": [
+        "langchain_llm",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, AI Sales' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [langchain_llm, revops_gtm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8138044) and align value prop to langchain_llm, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "1b8f343087f3228a",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, AI Sales",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8332467",
+      "tech_signals": [
+        "langchain_llm",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, AI Sales' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [langchain_llm, revops_gtm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8332467) and align value prop to langchain_llm, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c3895c4d60c8cf66",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, AI Startups - Grower",
+      "location": "San Francisco",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8238731",
+      "tech_signals": [
+        "sql_analytics",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "DATA_STACK",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, AI Startups - Grower' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [sql_analytics, revops_gtm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8238731) and align value prop to sql_analytics, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c799a99a59f82ca7",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Amer Platform (Growth Velocity)",
+      "location": "Chicago, San Francisco, New York",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8274927",
+      "tech_signals": [
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 64,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Amer Platform (Growth Velocity)' via Greenhouse (Intent 64/100 [WARM]). Detected stack: [revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8274927) and align value prop to revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "288e74460e691536",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive - Bridge",
+      "location": "SF, NYC, CHI, ATL, SEA",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8215824",
+      "tech_signals": [
+        "sql_analytics",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "DATA_STACK",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 72,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive - Bridge' via Greenhouse (Intent 72/100 [WARM]). Detected stack: [sql_analytics, revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8215824) and align value prop to sql_analytics, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "e77c34a69bba484d",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Bridge",
+      "location": "SF, NYC, SEA, CHI",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8077887",
+      "tech_signals": [
+        "sql_analytics",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "DATA_STACK",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 72,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Bridge ' via Greenhouse (Intent 72/100 [WARM]). Detected stack: [sql_analytics, revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8077887) and align value prop to sql_analytics, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "0ede5ccf98deda23",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Commercial (Grower)",
+      "location": "Chicago",
+      "posted_at": "2026-11-23",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8123027",
+      "tech_signals": [
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 64,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Commercial (Grower)' via Greenhouse (Intent 64/100 [WARM]). Detected stack: [revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8123027) and align value prop to revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "e8ca1cea0013d37f",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive (Commercial Grower, Japan)",
+      "location": "Tokyo",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8345653",
+      "tech_signals": [
+        "sql_analytics",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "DATA_STACK",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP",
+        "EXEC_LEADERSHIP_HIRE"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive (Commercial Grower, Japan)' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [sql_analytics, revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP', 'EXEC_LEADERSHIP_HIRE']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8345653) and align value prop to sql_analytics, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "d33594ca4ea22448",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Commercial Hunter",
+      "location": "Chicago",
+      "posted_at": "2026-11-23",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8379538",
+      "tech_signals": [
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 64,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Commercial Hunter' via Greenhouse (Intent 64/100 [WARM]). Detected stack: [revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8379538) and align value prop to revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "849c238ef8968285",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Commercial (Hunter)",
+      "location": "Chicago",
+      "posted_at": "2026-11-23",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=7277406",
+      "tech_signals": [
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 64,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Commercial (Hunter)' via Greenhouse (Intent 64/100 [WARM]). Detected stack: [revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=7277406) and align value prop to revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "a10895e89227f509",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Commercial Hunter Japan",
+      "location": "Japan",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=7789539",
+      "tech_signals": [
+        "sql_analytics",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "DATA_STACK",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 72,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Commercial Hunter Japan' via Greenhouse (Intent 72/100 [WARM]). Detected stack: [sql_analytics, revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=7789539) and align value prop to sql_analytics, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "0b52c2b210d704a2",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Commercial Scaled Grower",
+      "location": "Dublin",
+      "posted_at": "2026-11-23",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8411021",
+      "tech_signals": [
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 64,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Commercial Scaled Grower' via Greenhouse (Intent 64/100 [WARM]). Detected stack: [revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8411021) and align value prop to revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "75fc237597f3339f",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Commercial & SMB (India)",
+      "location": "Bangalore",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8352489",
+      "tech_signals": [
+        "sql_analytics",
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "DATA_STACK",
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Commercial & SMB (India)' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [sql_analytics, revops_gtm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=8352489) and align value prop to sql_analytics, revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "7c9efa2895f003b9",
+      "company_name": "Stripe",
+      "company_domain": "stripe.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Cross Border China",
+      "location": "Singapore",
+      "posted_at": "2026-11-19",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=7893199",
+      "tech_signals": [
+        "revops_gtm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP",
+        "EXEC_LEADERSHIP_HIRE"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Stripe (stripe.com) is actively hiring 'Account Executive, Cross Border China' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, payments_fintech]. Triggers: ['OUTBOUND_SCALE_UP', 'EXEC_LEADERSHIP_HIRE']. Pitch angle: Reference this live role (https://stripe.com/jobs/search?gh_jid=7893199) and align value prop to revops_gtm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "cf871fefbe09fcd5",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Enterprise",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$165,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 82,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Enterprise' via Greenhouse (Intent 82/100 [HOT]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "82ccb00c4e4b76ba",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Enterprise (Bengaluru, India)",
+      "location": "Bengaluru, India",
+      "posted_at": "2026-11-09",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5579204004?gh_jid=5579204004",
+      "tech_signals": [
+        "kubernetes_docker",
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "CLOUD_INFRA",
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Enterprise (Bengaluru, India)' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [kubernetes_docker, revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5579204004?gh_jid=5579204004) and align value prop to kubernetes_docker, revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "3287e0eca7bbac60",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Enterprise (Berlin, Germany)",
+      "location": "Berlin, Germany",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5783812004?gh_jid=5783812004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Enterprise (Berlin, Germany)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5783812004?gh_jid=5783812004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "42c3129b907ef785",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Enterprise (London, United Kingdom)",
+      "location": "London, England",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5458801004?gh_jid=5458801004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Enterprise (London, United Kingdom)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5458801004?gh_jid=5458801004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "cbdc5c683a376d75",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Enterprise (São Paulo, Brazil)",
+      "location": "São Paulo, Brazil",
+      "posted_at": "2026-10-29",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/6231956004?gh_jid=6231956004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Enterprise (São Paulo, Brazil)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/6231956004?gh_jid=6231956004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c7c5ce8bde34d3ef",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Enterprise (Tokyo, Japan)",
+      "location": "Tokyo, Japan",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5806875004?gh_jid=5806875004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Enterprise (Tokyo, Japan) ' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5806875004?gh_jid=5806875004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "06cd412ed4fbca26",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive - Figma Weave (London, United Kingdom)",
+      "location": "London, England",
+      "posted_at": "2026-11-06",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/6243897004?gh_jid=6243897004",
+      "tech_signals": [
+        "langchain_llm",
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive - Figma Weave (London, United Kingdom)' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [langchain_llm, revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/6243897004?gh_jid=6243897004) and align value prop to langchain_llm, revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "34e7a305034f60c0",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Mid-Market",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "posted_at": "2026-11-19",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5422236004?gh_jid=5422236004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$110,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 82,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Mid-Market' via Greenhouse (Intent 82/100 [HOT]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5422236004?gh_jid=5422236004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "e3847e4ab08f846b",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Mid-Market (Berlin, Germany)",
+      "location": "Berlin, Germany",
+      "posted_at": "2026-11-02",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5364702004?gh_jid=5364702004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Mid-Market (Berlin, Germany)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5364702004?gh_jid=5364702004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "42499b6736ddc46a",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Mid-Market (London, United Kingdom)",
+      "location": "London, England",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5415515004?gh_jid=5415515004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Mid-Market (London, United Kingdom)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5415515004?gh_jid=5415515004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "abe4329fd1470a0d",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Mid-Market, Mandarin Speaking (Singapore)",
+      "location": "Singapore",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/6161021004?gh_jid=6161021004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Mid-Market, Mandarin Speaking (Singapore)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/6161021004?gh_jid=6161021004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c7390e6bfef9e6e4",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Mid-Market (Paris, France)",
+      "location": "Paris, France",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5844225004?gh_jid=5844225004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Mid-Market (Paris, France)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5844225004?gh_jid=5844225004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "9c087a5e9c89ac9f",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Mid-Market (Sydney, Australia)",
+      "location": "Sydney, Australia",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/6117206004?gh_jid=6117206004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Mid-Market (Sydney, Australia)' via Greenhouse (Intent 73/100 [WARM]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/6117206004?gh_jid=6117206004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "fc450ffedf0ad168",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Public Sector - State & Local",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-10-28",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/6230952004?gh_jid=6230952004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$165,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 82,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, Public Sector - State & Local' via Greenhouse (Intent 82/100 [HOT]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/6230952004?gh_jid=6230952004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "2f17e68844b5ed82",
+      "company_name": "Figma",
+      "company_domain": "figma.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, SMB",
+      "location": "San Francisco, CA • New York, NY",
+      "posted_at": "2026-10-27",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/5694259004?gh_jid=5694259004",
+      "tech_signals": [
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$70,500",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 82,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Figma (figma.com) is actively hiring 'Account Executive, SMB ' via Greenhouse (Intent 82/100 [HOT]). Detected stack: [revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://boards.greenhouse.io/figma/jobs/5694259004?gh_jid=5694259004) and align value prop to revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "ad95112465218205",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Commercial",
+      "location": "Remote - Germany",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6231864004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "salesforce_crm",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Account Executive, Commercial' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, kubernetes_docker, cloudflare_edge, salesforce_crm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/6231864004) and align value prop to langchain_llm, kubernetes_docker, cloudflare_edge, salesforce_crm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "b91d75573d60635d",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Majors",
+      "location": "Hybrid - London",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5999792004",
+      "tech_signals": [
+        "langchain_llm",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "200,000 - 270,000 GBP",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 96,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Account Executive, Majors' via Greenhouse (Intent 96/100 [HOT]). Detected stack: [langchain_llm, aws, gcp, azure]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5999792004) and align value prop to langchain_llm, aws, gcp, azure.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "8f57e6782e0fb018",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Majors (APAC)",
+      "location": "Hybrid - Sydney",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5841911004",
+      "tech_signals": [
+        "langchain_llm",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Account Executive, Majors (APAC)' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, aws, gcp, azure]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5841911004) and align value prop to langchain_llm, aws, gcp, azure.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "aef5aebb501251e0",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Majors- Install Base (APAC)",
+      "location": "Hybrid - Sydney",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6100103004",
+      "tech_signals": [
+        "langchain_llm",
+        "aws",
+        "gcp",
+        "azure",
+        "cloudflare_edge",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Account Executive, Majors- Install Base (APAC)' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, aws, gcp, azure]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/6100103004) and align value prop to langchain_llm, aws, gcp, azure.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "ae7bd81a476c99b4",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive-Startups, EMEA (French or German Speaker)",
+      "location": "Hybrid - London",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5752956004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$140,000 - $240,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Account Executive-Startups, EMEA (French or German Speaker)' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, kubernetes_docker, cloudflare_edge, revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5752956004) and align value prop to langchain_llm, kubernetes_docker, cloudflare_edge, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "003419235cc198ca",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Startups, Greenfield",
+      "location": "Hybrid - San Francisco, New York City, Austin",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5624231004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$170,000 - $240,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 96,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Account Executive, Startups, Greenfield' via Greenhouse (Intent 96/100 [HOT]). Detected stack: [langchain_llm, kubernetes_docker, cloudflare_edge, revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5624231004) and align value prop to langchain_llm, kubernetes_docker, cloudflare_edge, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "082d33f3ad8ef19b",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Account Executive, Startups, Install Base",
+      "location": "Hybrid - San Francisco, New York City, Austin",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5789770004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$180,000-$240,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Account Executive, Startups, Install Base' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, kubernetes_docker, cloudflare_edge, revops_gtm]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5789770004) and align value prop to langchain_llm, kubernetes_docker, cloudflare_edge, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "d01bf75bf611f6ef",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Business Development Representative, Majors",
+      "location": "Hybrid - San Francisco, New York City, Austin",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5039945004",
+      "tech_signals": [
+        "langchain_llm",
+        "cloudflare_edge",
+        "typescript_react",
+        "salesforce_crm",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$100,000 - $120,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Business Development Representative, Majors' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, cloudflare_edge, typescript_react, salesforce_crm]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5039945004) and align value prop to langchain_llm, cloudflare_edge, typescript_react, salesforce_crm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "4263bacb60e067a7",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Business Development Representative, UK&I",
+      "location": "Hybrid - London",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5557835004",
+      "tech_signals": [
+        "langchain_llm",
+        "cloudflare_edge",
+        "typescript_react",
+        "salesforce_crm",
+        "hubspot_crm",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$75,000 - $110,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 76,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Business Development Representative, UK&I' via Greenhouse (Intent 76/100 [HOT]). Detected stack: [langchain_llm, cloudflare_edge, typescript_react, salesforce_crm]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5557835004) and align value prop to langchain_llm, cloudflare_edge, typescript_react, salesforce_crm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "ef565d3e10bc6f61",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Commercial Account Executive, Greenfield",
+      "location": "Hybrid - San Francisco, New York City, Austin",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/5042166004",
+      "tech_signals": [
+        "langchain_llm",
+        "cloudflare_edge",
+        "salesforce_crm",
+        "sales_engagement",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$221,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Commercial Account Executive, Greenfield ' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, cloudflare_edge, salesforce_crm, sales_engagement]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/5042166004) and align value prop to langchain_llm, cloudflare_edge, salesforce_crm, sales_engagement.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "22f41cc6979b998e",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Commercial Account Executive, Install Base",
+      "location": "Hybrid - San Francisco, New York City, Austin",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6123443004",
+      "tech_signals": [
+        "langchain_llm",
+        "cloudflare_edge",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$221,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Commercial Account Executive, Install Base' via Greenhouse (Intent 81/100 [HOT]). Detected stack: [langchain_llm, cloudflare_edge, revops_gtm]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/6123443004) and align value prop to langchain_llm, cloudflare_edge, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "e9e7f00cf668e7a5",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Community Manager, Experiential Marketing",
+      "location": "Hybrid - San Francisco",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6231540004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "cloudflare_edge"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA"
+      ],
+      "salary_range": "$104,000 - $163,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [],
+      "account_intent_score": 72,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Community Manager, Experiential Marketing' via Greenhouse (Intent 72/100 [WARM]). Detected stack: [langchain_llm, kubernetes_docker, cloudflare_edge]. Triggers: ['ACTIVE_HIRING']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/6231540004) and align value prop to langchain_llm, kubernetes_docker, cloudflare_edge.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "69fbfa12fcad2ad8",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Customer Support Engineer",
+      "location": "Remote - Australia",
+      "posted_at": "2026-11-30",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "terraform_iac",
+        "cloudflare_edge",
+        "typescript_react"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "ENGINEERING"
+      ],
+      "salary_range": "$120,000 - $175,000 (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [],
+      "account_intent_score": 66,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Customer Support Engineer' via Greenhouse (Intent 66/100 [WARM]). Detected stack: [langchain_llm, kubernetes_docker, terraform_iac, cloudflare_edge]. Triggers: ['ACTIVE_HIRING']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/6230763004) and align value prop to langchain_llm, kubernetes_docker, terraform_iac, cloudflare_edge.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "919d976b9b16fe6c",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Developer Experiences Manager",
+      "location": "Hybrid - London",
+      "posted_at": "2026-11-30",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "typescript_react"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "ENGINEERING"
+      ],
+      "salary_range": "£70,000 - £97,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Developer Experiences Manager' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, kubernetes_docker, cloudflare_edge, typescript_react]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/6270483004) and align value prop to langchain_llm, kubernetes_docker, cloudflare_edge, typescript_react.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "80e4dbce0d556d99",
+      "company_name": "Vercel",
+      "company_domain": "vercel.com",
+      "ats_source": "greenhouse",
+      "job_title": "Director, Partner Marketing",
+      "location": "Hybrid - San Francisco",
+      "posted_at": "2026-11-29",
+      "source_url": "https://job-boards.greenhouse.io/vercel/jobs/6268187004",
+      "tech_signals": [
+        "langchain_llm",
+        "kubernetes_docker",
+        "cloudflare_edge",
+        "typescript_react",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$225,000 - 275,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Vercel (vercel.com) is actively hiring 'Director, Partner Marketing' via Greenhouse (Intent 87/100 [HOT]). Detected stack: [langchain_llm, kubernetes_docker, cloudflare_edge, typescript_react]. Triggers: ['OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://job-boards.greenhouse.io/vercel/jobs/6268187004) and align value prop to langchain_llm, kubernetes_docker, cloudflare_edge, typescript_react.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "2998462568bb1e98",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Senior / Staff Fullstack Engineer",
+      "location": "Europe",
+      "posted_at": "2021-04-27",
+      "source_url": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "gcp",
+        "kubernetes_docker",
+        "typescript_react",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$200,000 - $280,000 (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 79,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Senior / Staff Fullstack Engineer' via Ashby (Intent 79/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, gcp, kubernetes_docker]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff) and align value prop to langchain_llm, sql_analytics, gcp, kubernetes_docker.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c9ca571ce000512a",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Senior / Staff Fullstack Engineer",
+      "location": "North America",
+      "posted_at": "2021-08-18",
+      "source_url": "https://jobs.ashbyhq.com/linear/cd5ae036-0223-427a-b038-ba16ef9dcb32",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "gcp",
+        "kubernetes_docker",
+        "typescript_react",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$200,000 - $280,000 (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 79,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Senior / Staff Fullstack Engineer' via Ashby (Intent 79/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, gcp, kubernetes_docker]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/cd5ae036-0223-427a-b038-ba16ef9dcb32) and align value prop to langchain_llm, sql_analytics, gcp, kubernetes_docker.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "512c7d6bced8f6e6",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Senior / Staff Product Engineer",
+      "location": "Europe",
+      "posted_at": "2022-01-22",
+      "source_url": "https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "gcp",
+        "kubernetes_docker",
+        "typescript_react",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$200,000 - $280,000 (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 79,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Senior / Staff Product Engineer' via Ashby (Intent 79/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, gcp, kubernetes_docker]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076) and align value prop to langchain_llm, sql_analytics, gcp, kubernetes_docker.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "af92a89d780fcde8",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Senior / Staff Product Engineer",
+      "location": "North America",
+      "posted_at": "2026-03-04",
+      "source_url": "https://jobs.ashbyhq.com/linear/12f8f208-0b9c-4569-bb3d-41c8a197029e",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "gcp",
+        "kubernetes_docker",
+        "typescript_react",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$240,000—$320,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Senior / Staff Product Engineer' via Ashby (Intent 87/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, gcp, kubernetes_docker]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/12f8f208-0b9c-4569-bb3d-41c8a197029e) and align value prop to langchain_llm, sql_analytics, gcp, kubernetes_docker.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "ccee387c348ba54c",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Product Engineer",
+      "location": "North America",
+      "posted_at": "2026-06-09",
+      "source_url": "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "gcp",
+        "kubernetes_docker",
+        "typescript_react",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$174,000—$245,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Product Engineer' via Ashby (Intent 87/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, gcp, kubernetes_docker]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b) and align value prop to langchain_llm, sql_analytics, gcp, kubernetes_docker.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "195ba45a90b919ad",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Product Manager",
+      "location": "North America",
+      "posted_at": "2026-01-21",
+      "source_url": "https://jobs.ashbyhq.com/linear/b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
+      "tech_signals": [
+        "langchain_llm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$204,000—$252,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Product Manager' via Ashby (Intent 73/100 [WARM]). Detected stack: [langchain_llm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/b7669c4b-eeca-421d-ba9a-d90203f6fcb2) and align value prop to langchain_llm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c8713d12b239b9c9",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Product Manager",
+      "location": "Europe",
+      "posted_at": "2026-01-21",
+      "source_url": "https://jobs.ashbyhq.com/linear/86abcce0-04b2-405c-9a8e-e0ca84813914",
+      "tech_signals": [
+        "langchain_llm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$204,000—$252,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Product Manager' via Ashby (Intent 73/100 [WARM]). Detected stack: [langchain_llm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/86abcce0-04b2-405c-9a8e-e0ca84813914) and align value prop to langchain_llm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "0f1192fc050ee96b",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Product Support Specialist, Pacific/Mountain Time",
+      "location": "North America",
+      "posted_at": "2026-05-28",
+      "source_url": "https://jobs.ashbyhq.com/linear/d062065e-05bb-42ce-a430-ec205695cc2e",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "typescript_react",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$95,000—$135,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Product Support Specialist, Pacific/Mountain Time' via Ashby (Intent 87/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, typescript_react, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/d062065e-05bb-42ce-a430-ec205695cc2e) and align value prop to langchain_llm, sql_analytics, typescript_react, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "7763f359b66914ee",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Senior / Staff Product Engineer, Applied AI",
+      "location": "North America",
+      "posted_at": "2025-07-10",
+      "source_url": "https://jobs.ashbyhq.com/linear/b4a7764e-c680-4bdf-9956-dc78f2ca94d5",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "gcp",
+        "kubernetes_docker",
+        "typescript_react",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$200,000 - $280,000 (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 79,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Senior / Staff Product Engineer, Applied AI' via Ashby (Intent 79/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, gcp, kubernetes_docker]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/b4a7764e-c680-4bdf-9956-dc78f2ca94d5) and align value prop to langchain_llm, sql_analytics, gcp, kubernetes_docker.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "2a370d4655dfc7c3",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Creative Producer",
+      "location": "North America",
+      "posted_at": "2026-10-21",
+      "source_url": "https://jobs.ashbyhq.com/linear/f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f",
+      "tech_signals": [
+        "langchain_llm"
+      ],
+      "tech_categories": [
+        "AI_ML"
+      ],
+      "salary_range": "",
+      "salary_source": "UNAVAILABLE",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 47,
+      "intent_tier": "MONITOR",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Creative Producer' via Ashby (Intent 47/100 [MONITOR]). Detected stack: [langchain_llm]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f) and align value prop to langchain_llm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "a007d5b52f775cd4",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Senior / Staff Product Designer",
+      "location": "North America",
+      "posted_at": "2026-04-23",
+      "source_url": "https://jobs.ashbyhq.com/linear/a264869e-f058-487c-ab7f-9b77dffa427c",
+      "tech_signals": [
+        "langchain_llm",
+        "payments_fintech",
+        "design_product"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "FINTECH_ERP",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$220,000–$268,250",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 81,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Senior / Staff Product Designer' via Ashby (Intent 81/100 [HOT]). Detected stack: [langchain_llm, payments_fintech, design_product]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/a264869e-f058-487c-ab7f-9b77dffa427c) and align value prop to langchain_llm, payments_fintech, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "2de38044e43e8307",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Developer Relations",
+      "location": "North America",
+      "posted_at": "2026-04-24",
+      "source_url": "https://jobs.ashbyhq.com/linear/1d652292-04d9-405c-8101-578efd020e94",
+      "tech_signals": [
+        "langchain_llm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$120,000 - $175,000 (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 61,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Developer Relations' via Ashby (Intent 61/100 [WARM]). Detected stack: [langchain_llm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/1d652292-04d9-405c-8101-578efd020e94) and align value prop to langchain_llm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "98c8743ffe85e938",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Developer Relations",
+      "location": "Europe",
+      "posted_at": "2026-04-24",
+      "source_url": "https://jobs.ashbyhq.com/linear/62a4524c-75da-499e-b150-7f68ce9f2da3",
+      "tech_signals": [
+        "langchain_llm",
+        "payments_fintech"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "FINTECH_ERP"
+      ],
+      "salary_range": "$120,000 - $175,000 (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 61,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Developer Relations' via Ashby (Intent 61/100 [WARM]). Detected stack: [langchain_llm, payments_fintech]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/62a4524c-75da-499e-b150-7f68ce9f2da3) and align value prop to langchain_llm, payments_fintech.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c4b8f4086a6cfed8",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Product Marketing Manager",
+      "location": "North America",
+      "posted_at": "2026-06-30",
+      "source_url": "https://jobs.ashbyhq.com/linear/c0abc97e-b4d7-4ad7-bd13-bc40f4023227",
+      "tech_signals": [
+        "langchain_llm",
+        "revops_gtm",
+        "payments_fintech",
+        "design_product"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "GTM_REVOPS",
+        "FINTECH_ERP",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$145,000—$192,500",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Product Marketing Manager' via Ashby (Intent 87/100 [HOT]). Detected stack: [langchain_llm, revops_gtm, payments_fintech, design_product]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/c0abc97e-b4d7-4ad7-bd13-bc40f4023227) and align value prop to langchain_llm, revops_gtm, payments_fintech, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "1e57b02b89b79b96",
+      "company_name": "Linear",
+      "company_domain": "linear.app",
+      "ats_source": "ashby",
+      "job_title": "Product Marketing Manager",
+      "location": "London",
+      "posted_at": "2026-07-01",
+      "source_url": "https://jobs.ashbyhq.com/linear/b3346acf-44be-4565-b1c0-10d482d3ad4e",
+      "tech_signals": [
+        "langchain_llm",
+        "revops_gtm",
+        "payments_fintech",
+        "design_product"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "GTM_REVOPS",
+        "FINTECH_ERP",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$145,000—$192,500",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 87,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Linear (linear.app) is actively hiring 'Product Marketing Manager' via Ashby (Intent 87/100 [HOT]). Detected stack: [langchain_llm, revops_gtm, payments_fintech, design_product]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/linear/b3346acf-44be-4565-b1c0-10d482d3ad4e) and align value prop to langchain_llm, revops_gtm, payments_fintech, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "a03e0eaab54e47ca",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Head of Global Security Assurance",
+      "location": "San Francisco, California",
+      "posted_at": "2026-11-25",
+      "source_url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+      "tech_signals": [
+        "soc2_compliance",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "SECURITY",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$250,000 - $300,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "SECURITY_COMPLIANCE_PUSH",
+        "EXEC_LEADERSHIP_HIRE"
+      ],
+      "account_intent_score": 86,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Head of Global Security Assurance' via Ashby (Intent 86/100 [HOT]). Detected stack: [soc2_compliance, revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'SECURITY_COMPLIANCE_PUSH', 'EXEC_LEADERSHIP_HIRE']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0) and align value prop to soc2_compliance, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "481f30b43be87875",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Software Engineer, AI Connections (Developer Platform)",
+      "location": "San Francisco, California",
+      "posted_at": "2026-08-24",
+      "source_url": "https://jobs.ashbyhq.com/notion/1fc309c8-da20-4ff2-84c7-8b863ece2b0a",
+      "tech_signals": [
+        "langchain_llm",
+        "typescript_react"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "ENGINEERING"
+      ],
+      "salary_range": "$272,000 – $304,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 73,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Software Engineer, AI Connections (Developer Platform)' via Ashby (Intent 73/100 [WARM]). Detected stack: [langchain_llm, typescript_react]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/1fc309c8-da20-4ff2-84c7-8b863ece2b0a) and align value prop to langchain_llm, typescript_react.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "9f7f585b5ed201dc",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Business Development Representative, New York",
+      "location": "New York, New York",
+      "posted_at": "2026-04-02",
+      "source_url": "https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13",
+      "tech_signals": [
+        "salesforce_crm",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$100,000 - $115,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 82,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Business Development Representative, New York' via Ashby (Intent 82/100 [HOT]). Detected stack: [salesforce_crm, revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13) and align value prop to salesforce_crm, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "859f72098b658367",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Business Development Representative, San Francisco",
+      "location": "San Francisco, California",
+      "posted_at": "2026-04-01",
+      "source_url": "https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36",
+      "tech_signals": [
+        "salesforce_crm",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$100,000 - $115,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 82,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Business Development Representative, San Francisco' via Ashby (Intent 82/100 [HOT]). Detected stack: [salesforce_crm, revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36) and align value prop to salesforce_crm, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "2beb9b9353ac2555",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Business Development Representative",
+      "location": "Tokyo, Japan",
+      "posted_at": "2025-07-25",
+      "source_url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733",
+      "tech_signals": [
+        "salesforce_crm",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$75,000 - $110,000 OTE (US Est.)",
+      "salary_source": "ROLE_BENCHMARK_EST",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 71,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Business Development Representative' via Ashby (Intent 71/100 [WARM]). Detected stack: [salesforce_crm, revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733) and align value prop to salesforce_crm, revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "6f38c5ccbb3fa534",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Forward Deployed Engineer, GTM, AMER",
+      "location": "San Francisco, California",
+      "posted_at": "2025-08-07",
+      "source_url": "https://jobs.ashbyhq.com/notion/10437426-14c8-4c45-8075-67959ce80393",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "python",
+        "typescript_react",
+        "go_rust",
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "ENGINEERING",
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$175,000 - $240,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 96,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Forward Deployed Engineer, GTM, AMER' via Ashby (Intent 96/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, python, typescript_react]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/10437426-14c8-4c45-8075-67959ce80393) and align value prop to langchain_llm, sql_analytics, python, typescript_react.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "ca6c1cd142363b49",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Manager, Sales Development",
+      "location": "New York, New York",
+      "posted_at": "2026-10-13",
+      "source_url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399",
+      "tech_signals": [
+        "langchain_llm",
+        "revops_gtm",
+        "design_product"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "GTM_REVOPS",
+        "PRODUCT_GROWTH"
+      ],
+      "salary_range": "$230,000 - $245,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 90,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Manager, Sales Development' via Ashby (Intent 90/100 [HOT]). Detected stack: [langchain_llm, revops_gtm, design_product]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399) and align value prop to langchain_llm, revops_gtm, design_product.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "7e317c79fc465c9e",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Outcomes Architect Manager",
+      "location": "Dublin, Ireland",
+      "posted_at": "2026-10-23",
+      "source_url": "https://jobs.ashbyhq.com/notion/886bb3d2-45ac-45c6-ae21-62ba0b905b3c",
+      "tech_signals": [
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "€123,000-€138,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 74,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Outcomes Architect Manager' via Ashby (Intent 74/100 [WARM]). Detected stack: [revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/886bb3d2-45ac-45c6-ae21-62ba0b905b3c) and align value prop to revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "855378ad8e54a9a6",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Sales Recruiter",
+      "location": "New York, New York",
+      "posted_at": "2026-08-25",
+      "source_url": "https://jobs.ashbyhq.com/notion/f663839e-46ac-44ad-9720-da2b6aa28093",
+      "tech_signals": [
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "$136,000 - $170,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 74,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Sales Recruiter' via Ashby (Intent 74/100 [WARM]). Detected stack: [revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/f663839e-46ac-44ad-9720-da2b6aa28093) and align value prop to revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "7bbf30bd8dfad426",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Solutions Consultant Manager, Commercial (Sales Leadership)",
+      "location": "Tokyo, Japan",
+      "posted_at": "2026-11-25",
+      "source_url": "https://jobs.ashbyhq.com/notion/e95ff317-92fe-4e34-88da-a83fe093f017",
+      "tech_signals": [
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "",
+      "salary_source": "UNAVAILABLE",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 56,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Solutions Consultant Manager, Commercial (Sales Leadership)' via Ashby (Intent 56/100 [WARM]). Detected stack: [revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/e95ff317-92fe-4e34-88da-a83fe093f017) and align value prop to revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "c02bf147f10dd3f2",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Commercial Solutions Consultant",
+      "location": "Singapore",
+      "posted_at": "2026-11-13",
+      "source_url": "https://jobs.ashbyhq.com/notion/b944fa33-8b3c-4078-90c8-b9733d93bfd6",
+      "tech_signals": [
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "",
+      "salary_source": "UNAVAILABLE",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 47,
+      "intent_tier": "MONITOR",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Commercial Solutions Consultant' via Ashby (Intent 47/100 [MONITOR]). Detected stack: [revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/b944fa33-8b3c-4078-90c8-b9733d93bfd6) and align value prop to revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "34feede0cafb0350",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Engineering Manager, Mobile AI",
+      "location": "New York, New York",
+      "posted_at": "2026-05-21",
+      "source_url": "https://jobs.ashbyhq.com/notion/3979a6f5-2abb-447b-bd3a-0565b06bae24",
+      "tech_signals": [],
+      "tech_categories": [],
+      "salary_range": "$255k - $290k per year",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION"
+      ],
+      "account_intent_score": 57,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Engineering Manager, Mobile AI' via Ashby (Intent 57/100 [WARM]). Detected stack: [general_b2b]. Triggers: ['AI_BUDGET_EXPANSION']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/3979a6f5-2abb-447b-bd3a-0565b06bae24) and align value prop to general_b2b.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "43fa7e41d0707999",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Solutions Consultant Manager, Enterprise (Sales Leadership)",
+      "location": "Tokyo, Japan",
+      "posted_at": "2026-08-05",
+      "source_url": "https://jobs.ashbyhq.com/notion/9fe70944-f84f-421c-8168-bbf21d4b4ca4",
+      "tech_signals": [
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "",
+      "salary_source": "UNAVAILABLE",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 56,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Solutions Consultant Manager, Enterprise (Sales Leadership)' via Ashby (Intent 56/100 [WARM]). Detected stack: [revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/9fe70944-f84f-421c-8168-bbf21d4b4ca4) and align value prop to revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "ba5a0a7e5d0776d9",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "General Manager, DACH",
+      "location": "Munich, Germany",
+      "posted_at": "2026-08-20",
+      "source_url": "https://jobs.ashbyhq.com/notion/951a7b72-4cb3-4726-be5e-5359269d4929",
+      "tech_signals": [
+        "revops_gtm"
+      ],
+      "tech_categories": [
+        "GTM_REVOPS"
+      ],
+      "salary_range": "€350,000 - 420,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "OUTBOUND_SCALE_UP"
+      ],
+      "account_intent_score": 74,
+      "intent_tier": "WARM",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'General Manager, DACH' via Ashby (Intent 74/100 [WARM]). Detected stack: [revops_gtm]. Triggers: ['AI_BUDGET_EXPANSION', 'OUTBOUND_SCALE_UP']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/951a7b72-4cb3-4726-be5e-5359269d4929) and align value prop to revops_gtm.",
+      "is_new_posting": false
+    },
+    {
+      "job_uid": "90fb819a0826c2fd",
+      "company_name": "Notion",
+      "company_domain": "notion.so",
+      "ats_source": "ashby",
+      "job_title": "Security Engineer, Detection and Response",
+      "location": "San Francisco, California",
+      "posted_at": "2026-09-28",
+      "source_url": "https://jobs.ashbyhq.com/notion/06e1d3a8-2706-4ed9-9fe6-8b69607de18e",
+      "tech_signals": [
+        "langchain_llm",
+        "sql_analytics",
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes_docker",
+        "python",
+        "soc2_compliance"
+      ],
+      "tech_categories": [
+        "AI_ML",
+        "DATA_STACK",
+        "CLOUD_INFRA",
+        "ENGINEERING",
+        "SECURITY"
+      ],
+      "salary_range": "$185,000 - $280,000",
+      "salary_source": "POSTING_EXACT",
+      "active_buying_triggers": [
+        "AI_BUDGET_EXPANSION",
+        "SECURITY_COMPLIANCE_PUSH"
+      ],
+      "account_intent_score": 96,
+      "intent_tier": "HOT",
+      "account_outreach_brief": "Notion (notion.so) is actively hiring 'Security Engineer, Detection and Response' via Ashby (Intent 96/100 [HOT]). Detected stack: [langchain_llm, sql_analytics, aws, gcp]. Triggers: ['AI_BUDGET_EXPANSION', 'SECURITY_COMPLIANCE_PUSH']. Pitch angle: Reference this live role (https://jobs.ashbyhq.com/notion/06e1d3a8-2706-4ed9-9fe6-8b69607de18e) and align value prop to langchain_llm, sql_analytics, aws, gcp.",
+      "is_new_posting": false
+    }
+  ],
+  "telemetry": {
+    "plan_tier": "PRO",
+    "paywall_truncated": false,
+    "total_records": 75,
+    "fill_rates": {
+      "tech_signals_pct": 98.7,
+      "salary_exact_pct": 42.7,
+      "salary_total_pct": 93.3,
+      "intent_score_pct": 100.0
+    },
+    "delta_stats": {
+      "total_scanned": 75,
+      "new_postings_detected": 0,
+      "previously_seen": 75
+    },
+    "webhook_result": {
+      "locked_in_free_tier": false
+    },
+    "per_company_stats": [
+      {
+        "company": "Stripe",
+        "ats": "greenhouse",
+        "fetched": 15,
+        "latency_ms": 817
+      },
+      {
+        "company": "Figma",
+        "ats": "greenhouse",
+        "fetched": 15,
+        "latency_ms": 603
+      },
+      {
+        "company": "Vercel",
+        "ats": "greenhouse",
+        "fetched": 15,
+        "latency_ms": 558
+      },
+      {
+        "company": "Linear",
+        "ats": "ashby",
+        "fetched": 15,
+        "latency_ms": 562
+      },
+      {
+        "company": "Notion",
+        "ats": "ashby",
+        "fetched": 15,
+        "latency_ms": 693
+      }
+    ]
+  }
+}

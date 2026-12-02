@@ -1,0 +1,71 @@
+{
+  "title": "GTM Intent Radar Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": {
+      "title": "Target Companies (Domain or ATS Slug)",
+      "type": "array",
+      "description": "Target company domains or ATS slugs.",
+      "editor": "stringList",
+      "default": [
+        "stripe.com",
+        "figma.com",
+        "vercel.com",
+        "linear.app",
+        "notion.so"
+      ]
+    },
+    "planTier": {
+      "title": "Execution Mode",
+      "type": "string",
+      "enum": [
+        "APIFY_PPE",
+        "PRO",
+        "FREE"
+      ],
+      "default": "APIFY_PPE",
+      "description": "Execution tier mode (APIFY_PPE, PRO, or FREE).",
+      "editor": "select"
+    },
+    "maxJobsPerCompany": {
+      "title": "Max Jobs Per Company",
+      "type": "integer",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Maximum jobs to fetch per company."
+    },
+    "minIntentScore": {
+      "title": "Minimum Intent Score (0-100)",
+      "type": "integer",
+      "default": 40,
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Minimum buying intent score (0-100)."
+    },
+    "keywordFilter": {
+      "title": "Optional Keyword Filter",
+      "type": "array",
+      "editor": "stringList",
+      "default": [],
+      "description": "Optional keywords to filter job postings."
+    },
+    "enableSalaryBenchmark": {
+      "title": "Enable Transparent Role Salary Benchmark Fallback",
+      "type": "boolean",
+      "default": true,
+      "description": "Fallback to transparent US role salary benchmarks when omitted."
+    },
+    "webhookUrl": {
+      "title": "Clay / n8n / Slack Webhook URL (Pro / PPE)",
+      "type": "string",
+      "editor": "textfield",
+      "default": "",
+      "description": "Optional Clay, n8n, or Slack webhook URL."
+    }
+  },
+  "required": [
+    "companies"
+  ]
+}

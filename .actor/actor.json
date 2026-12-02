@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "gtm-intent-radar-ats-signals",
+  "title": "GTM Intent Radar - Live ATS Buying Signals",
+  "description": "Official public Greenhouse, Lever, and Ashby hiring intent signals. Extracts 100+ tech stack signals, salary bands, buying triggers, daily deltas, and Clay/n8n-ready outreach briefs.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "output": "./output_schema.json"
+}
