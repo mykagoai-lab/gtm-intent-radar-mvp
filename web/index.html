@@ -9,17 +9,21 @@
     * { box-sizing:border-box; }
     body { margin:0; font-family:Inter,system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
     .wrap { max-width:980px; margin:0 auto; padding:28px 20px 64px; }
-    nav { display:flex; justify-content:space-between; align-items:center; padding-bottom:24px; border-bottom:1px solid var(--border); }
+    nav { display:flex; justify-content:space-between; align-items:center; padding-bottom:24px; border-bottom:1px solid var(--border); flex-wrap:wrap; gap:10px; }
     .brand { font-weight:800; font-size:1.1rem; }
     .badge { font-size:0.75rem; background:#1e293b; color:var(--accent); padding:4px 10px; border-radius:999px; border:1px solid var(--border); }
-    .hero { text-align:center; padding:44px 0 28px; }
-    h1 { font-size:2.2rem; margin:0 0 12px; }
-    .sub { color:var(--muted); max-width:660px; margin:0 auto 28px; }
+    .hero { text-align:center; padding:42px 0 24px; }
+    h1 { font-size:2.2rem; margin:0 0 12px; letter-spacing:-0.02em; }
+    .sub { color:var(--muted); max-width:660px; margin:0 auto 24px; }
     .bar { display:flex; gap:10px; max-width:680px; margin:0 auto; }
     input { flex:1; padding:14px 16px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:1rem; }
     button { padding:14px 22px; border-radius:10px; border:none; background:var(--accent); color:#04111d; font-weight:700; cursor:pointer; }
+    button:hover { filter:brightness(1.08); }
+    .chips { margin-top:12px; display:flex; justify-content:center; gap:8px; flex-wrap:wrap; align-items:center; font-size:0.82rem; color:var(--muted); }
+    .chip { background:#162040; color:#cbd5e1; border:1px solid var(--border); padding:4px 10px; border-radius:999px; cursor:pointer; font-size:0.8rem; font-weight:600; }
+    .chip:hover { border-color:var(--accent); color:#fff; }
     .meta { margin-top:12px; font-size:0.85rem; color:var(--muted); }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-top:26px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-top:24px; }
     table { width:100%; border-collapse:collapse; margin-top:12px; font-size:0.9rem; }
     th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); }
     th { color:var(--muted); }
@@ -32,23 +36,31 @@
   <div class="wrap">
     <nav>
       <div class="brand">⚡ GTM Intent Radar</div>
-      <div style="display:flex;gap:12px;align-items:center;">
+      <div style="display:flex;gap:10px;align-items:center;">
         <span class="badge">Official Public ATS API</span>
-        <span class="badge">No Sales Call Required</span>
+        <span class="badge">Pay-Per-Event from $0.01/signal</span>
       </div>
     </nav>
     <section class="hero">
       <h1>Turn Live ATS Job Boards into B2B Buying Signals.</h1>
       <p class="sub">Real-time Greenhouse, Lever &amp; Ashby hiring velocity, 100+ tech stack triggers, and Clay/n8n-ready outreach briefs. No demo gates. Instant TTV under 60 seconds.</p>
       <div class="bar">
-        <input id="slugInput" type="text" value="stripe" placeholder="Enter Greenhouse slug (e.g., stripe, figma, vercel)" />
+        <input id="slugInput" type="text" value="stripe" placeholder="Enter Greenhouse slug (e.g., stripe, figma, vercel, datadog)" />
         <button onclick="runLiveLookup()">Run Radar</button>
+      </div>
+      <div class="chips">
+        <span>Try live:</span>
+        <button type="button" class="chip" onclick="quickRun('stripe')">stripe</button>
+        <button type="button" class="chip" onclick="quickRun('figma')">figma</button>
+        <button type="button" class="chip" onclick="quickRun('vercel')">vercel</button>
+        <button type="button" class="chip" onclick="quickRun('datadog')">datadog</button>
+        <button type="button" class="chip" onclick="quickRun('coinbase')">coinbase</button>
       </div>
       <div class="meta">Free Tier: <strong id="leftCnt">15</strong>/15 instant lookups remaining &bull; No credit card required</div>
     </section>
     <section class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-        <strong id="statusText">Live Greenhouse Preview — Click "Run Radar" to query official ATS API</strong>
+        <strong id="statusText">Live Greenhouse Preview — Click "Run Radar" or any company chip above</strong>
         <span class="badge" id="latencyBadge">Ready</span>
       </div>
       <table>
@@ -59,27 +71,31 @@
       </table>
       <div class="paywall">
         <div>
-          <strong>🔒 Pro &amp; Apify PPE Paywall ($49/mo or $0.05/event)</strong><br />
-          <span style="color:#cbd5e1;font-size:0.88rem;">Unlock Daily Delta Alerts, Clay / n8n / Slack Webhooks, Ashby + Lever multi-ATS, and full CSV/JSON export.</span>
+          <strong>🔒 Full Multi-ATS &amp; Automation on Apify Store ($0.01/signal · No Monthly Lock-in)</strong><br />
+          <span style="color:#cbd5e1;font-size:0.88rem;">Unlock Greenhouse + Lever + Ashby batch runs, Daily Delta Alerts, Clay / n8n / Slack Webhooks, AI Outreach Briefs &amp; CSV/JSON export.</span>
         </div>
-        <a href="https://apify.com/clearbenchlab/gtm-intent-radar-ats-signals" target="_blank" rel="noopener" style="text-decoration:none;"><button type="button">Run on Apify Store / Upgrade →</button></a>
+        <a href="https://apify.com/clearbenchlab/gtm-intent-radar-ats-signals" target="_blank" rel="noopener" style="text-decoration:none;"><button type="button">Run on Apify Store →</button></a>
       </div>
     </section>
     <div class="legal">Public B2B ATS Data Aggregator (Greenhouse / Lever / Ashby official public endpoints only). Zero personal applicant PII collected.</div>
   </div>
   <script>
     const TECH_RX = {
-      "AI/LLM": /\b(ai|llm|rag|langchain|openai|anthropic|pytorch|ml)\b/i,
-      "Cloud/K8s": /\b(aws|gcp|azure|kubernetes|k8s|terraform|docker)\b/i,
-      "Data": /\b(snowflake|databricks|dbt|sql|kafka|bigquery)\b/i,
-      "GTM/CRM": /\b(salesforce|hubspot|revops|outbound|gtm|enterprise sales)\b/i,
-      "Security": /\b(soc\s?2|iso\s?27001|fedramp|security|iam|okta)\b/i
+      "AI/LLM": /(ai|llm|rag|langchain|openai|anthropic|pytorch|ml)/i,
+      "Cloud/K8s": /(aws|gcp|azure|kubernetes|k8s|terraform|docker)/i,
+      "Data": /(snowflake|databricks|dbt|sql|kafka|bigquery)/i,
+      "GTM/CRM": /(salesforce|hubspot|revops|outbound|gtm|enterprise sales)/i,
+      "Security": /(soc\s?2|iso\s?27001|fedramp|security|iam|okta)/i
     };
     const KEY = "gtm_radar_free_used";
     function getLeft() { return Math.max(0, 15 - Number(localStorage.getItem(KEY) || "0")); }
     document.getElementById("leftCnt").textContent = getLeft();
+    function quickRun(slug) {
+      document.getElementById("slugInput").value = slug;
+      runLiveLookup();
+    }
     async function runLiveLookup() {
-      if (getLeft() <= 0) { alert("Free tier limit (15 lookups) reached. Upgrade to Pro ($49/mo) or run via Apify PPE."); return; }
+      if (getLeft() <= 0) { alert("Free tier limit (15 lookups) reached. Run full batch & webhooks on Apify Store from $0.01/signal."); return; }
       const slug = (document.getElementById("slugInput").value || "").trim().toLowerCase().replace(/\..*$/, "");
       if (!slug) return;
       const statusEl = document.getElementById("statusText");
@@ -96,14 +112,14 @@
         localStorage.setItem(KEY, String(Number(localStorage.getItem(KEY) || "0") + 1));
         document.getElementById("leftCnt").textContent = getLeft();
         latEl.textContent = `${ms}ms · ${data.jobs?.length || 0} active roles`;
-        statusEl.textContent = `Live Preview for ${slug} (Showing 5 of ${data.jobs?.length || 0} roles — Pro unlocks full export & daily deltas)`;
+        statusEl.textContent = `Live Preview for ${slug} (Showing 5 of ${data.jobs?.length || 0} roles — Apify Actor unlocks full export & daily deltas)`;
         bodyEl.innerHTML = jobs.length ? jobs.map(j => {
           const text = `${j.title || ""} ${j.content || ""}`;
           const tags = Object.keys(TECH_RX).filter(k => TECH_RX[k].test(text));
           const score = Math.min(100, 40 + tags.length * 15);
           return `<tr><td><strong>${(j.title || "").replace(/</g,"&lt;")}</strong></td><td>${((j.location && j.location.name) || "Remote").replace(/</g,"&lt;")}</td><td>${tags.join(", ") || "General B2B"}</td><td><span class="pill">${score}/100</span></td><td><a href="${j.absolute_url}" target="_blank" rel="noopener" style="color:#38bdf8;">Official URL ↗</a></td></tr>`;
         }).join("") : '<tr><td colspan="5">No public Greenhouse roles found.</td></tr>';
-      } catch (e) { statusEl.textContent = `Lookup failed (${e.message}). Try 'stripe', 'figma', or 'vercel'.`; }
+      } catch (e) { statusEl.textContent = `Lookup failed (${e.message}). Try 'stripe', 'figma', 'vercel', or 'datadog'.`; }
     }
   </script>
 </body>
